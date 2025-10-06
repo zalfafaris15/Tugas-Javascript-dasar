@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="cuaca.css"> <!-- Hubungkan ke CSS eksternal -->
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Dashboard</h1>
+        <p class="subtitle">Masukan nama kota untuk melihat cuaca</p>
+
+        <div class="input-group">
+            <label for="city-input">Nama Kota</label>
+            <input type="text" id="city-input" placeholder="Contoh: Jakarta">
+        </div>
+
+        <button id="check-weather">Cek Cuaca</button>
+
+        <div id="result" class="result"></div>
+
+        <div class="available-cities">
+            <strong>Kota yang tersedia:</strong>
+            <div class="city-list">Jakarta, Bandung, Surabaya, Samarinda</div>
+        </div>
+    </div>
+
+    <script src="cuaca.js"></script> <!-- Hubungkan ke JavaScript eksternal -->
+</body>
+</html>

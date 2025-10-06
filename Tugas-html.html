@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Nilai Mahasiswa</title>
+    <link rel="stylesheet" href="Tugas-css.css">
+</head>
+<body>
+    <div class="card">
+        <h1 id="header-title">Laporan Studi</h1>
+
+        <div>
+            <label for="nama">Input untuk Nama Mahasiswa</label><br>
+            <input type="text" id="nama" placeholder="Masukkan Nama">
+        </div>
+
+        <div>
+            <label for="nilai">Input untuk Nilai Mahasiswa</label><br>
+            <input type="number" id="nilai" placeholder="Masukkan Nilai">
+        </div>
+
+        <button id="submit-btn">Submit</button>
+
+        <div id="hasil">
+            <h2>Menampilkan Hasil</h2>
+            <p>Nama: <span id="nama-mhs"></span></p>
+            <p>Nilai: <span id="nilai-mhs"></span></p>
+            <p id="status-kelulusan">Status: Sedang diproses...</p>
+        </div>
+    </div>
+
+    <script src="Tugas-java.js"></script>
+</body>
+</html>
